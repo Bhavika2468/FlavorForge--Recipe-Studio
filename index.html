@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>FlavorForge | Premium Recipe Studio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- Floating Background -->
+
+<div class="floating-bg">
+
+<div class="circle c1"></div>
+<div class="circle c2"></div>
+<div class="circle c3"></div>
+<div class="circle c4"></div>
+
+</div>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar">
+
+<div class="logo">
+
+🍽 <span>FlavorForge</span>
+
+</div>
+
+<ul class="nav-links">
+
+<li><a href="#">Home</a></li>
+
+<li><a href="#recipes">Recipes</a></li>
+
+<li><a href="#planner">Meal Planner</a></li>
+
+<li><a href="#shopping">Shopping</a></li>
+
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+<div class="nav-icons">
+
+<button id="themeBtn">
+
+<i class="fa-solid fa-moon"></i>
+
+</button>
+
+<button id="favBtn">
+
+<i class="fa-solid fa-heart"></i>
+
+</button>
+
+</div>
+
+</nav>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<p class="small-title">
+
+WELCOME TO FLAVORFORGE
+
+</p>
+
+<h1>
+
+Cook Like A <span>Professional Chef</span>
+
+</h1>
+
+<p class="hero-text">
+
+Discover thousands of delicious recipes,
+save your favorites,
+plan your meals,
+and enjoy cooking with an elegant experience.
+
+</p>
+
+<div class="search-box">
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+<input
+id="search"
+type="text"
+placeholder="Search Pasta, Pizza, Cake..."
+>
+
+<button>
+
+Search
+
+</button>
+
+</div>
+
+<div class="hero-buttons">
+
+<button class="explore">
+
+Explore Recipes
+
+</button>
+
+<button class="watch">
+
+Watch Demo
+
+</button>
+
+</div>
+
+</div>
+
+<div class="hero-image">
+
+<img
+
+src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=900&q=80"
+
+alt="Food">
+
+</div>
+
+</section>
+
+<!-- ================= STATS ================= -->
+
+<section class="stats">
+
+<div>
+
+<h2>500+</h2>
+
+<p>Recipes</p>
+
+</div>
+
+<div>
+
+<h2>80K+</h2>
+
+<p>Happy Users</p>
+
+</div>
+
+<div>
+
+<h2>120+</h2>
+
+<p>Countries</p>
+
+</div>
+
+<div>
+
+<h2>4.9★</h2>
+
+<p>Rating</p>
+
+</div>
+
+</section>
+
+<!-- ================= CATEGORIES ================= -->
+
+<section class="categories">
+
+<h2>
+
+Browse By Category
+
+</h2>
+
+<div class="chips">
+
+<button class="active">
+
+🍳 Breakfast
+
+</button>
+
+<button>
+
+🍕
+
+Italian
+
+</button>
+
+<button>
+
+🍛 Indian
+
+</button>
+
+<button>
+
+🥗 Healthy
+
+</button>
+
+<button>
+
+🍰 Dessert
+
+</button>
+
+<button>
+
+🍜 Chinese
+
+</button>
+
+<button>
+
+🌮 Mexican
+
+</button>
+
+<button>
+
+🥤 Drinks
+
+</button>
+
+<button>
+
+🍔 Burgers
+
+</button>
+
+<button>
+
+🍣 Japanese
+
+</button>
+
+</div>
+
+</section>
+
+<!-- ================= FEATURED ================= -->
+
+<section class="featured">
+
+<div class="featured-text">
+
+<h5>
+
+FEATURED TODAY
+
+</h5>
+
+<h2>
+
+Creamy Chicken Alfredo Pasta
+
+</h2>
+
+<p>
+
+One of the most loved Italian dishes
+made with parmesan cheese,
+garlic,
+cream and grilled chicken.
+
+</p>
+
+<div class="details">
+
+<span>
+
+⏱ 25 mins
+
+</span>
+
+<span>
+
+🔥 520 kcal
+
+</span>
+
+<span>
+
+⭐ 4.9
+
+</span>
+
+</div>
+
+<button>
+
+View Recipe →
+
+</button>
+
+</div>
+
+<div class="featured-image">
+
+<img
+
+src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?auto=format&fit=crop&w=900&q=80"
+
+alt="Pasta">
+
+</div>
+
+</section>
+
+<!-- Trending section starts here in Part 2 -->
+
+<section id="recipes">
+
+<h2 class="section-title">
+
+🔥 Trending Recipes
+
+</h2>
+
+<div id="recipeContainer">
+
+<!-- JS will generate recipe cards -->
+
+</div>
+
+</section>
+<!-- ================= RECIPE OF THE DAY ================= -->
+
+<section class="recipe-day">
+
+    <div class="recipe-day-content">
+
+        <div class="recipe-day-image">
+
+            <img src="https://images.unsplash.com/photo-1604908176997-4317b4d4b7de?auto=format&fit=crop&w=900&q=80"
+                alt="Recipe Of The Day">
+
+        </div>
+
+        <div class="recipe-day-text">
+
+            <span class="tag">🍽 RECIPE OF THE DAY</span>
+
+            <h2>Butter Chicken</h2>
+
+            <p>
+
+                Rich, creamy and full of Indian spices.
+                A perfect combination with naan or jeera rice.
+
+            </p>
+
+            <div class="recipe-info">
+
+                <div>
+
+                    <h4>40 Min</h4>
+
+                    <small>Cooking Time</small>
+
+                </div>
+
+                <div>
+
+                    <h4>620</h4>
+
+                    <small>Calories</small>
+
+                </div>
+
+                <div>
+
+                    <h4>Hard</h4>
+
+                    <small>Difficulty</small>
+
+                </div>
+
+            </div>
+
+            <button class="primary-btn">
+
+                View Full Recipe
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= WHY CHOOSE US ================= -->
+
+<section class="why-us">
+
+    <h2>
+
+        Why Choose FlavorForge?
+
+    </h2>
+
+    <div class="features">
+
+        <div class="feature-card">
+
+            <i class="fa-solid fa-utensils"></i>
+
+            <h3>1000+ Recipes</h3>
+
+            <p>
+
+                Explore cuisines from all around the world.
+
+            </p>
+
+        </div>
+
+        <div class="feature-card">
+
+            <i class="fa-solid fa-heart"></i>
+
+            <h3>Save Favorites</h3>
+
+            <p>
+
+                Store recipes forever using LocalStorage.
+
+            </p>
+
+        </div>
+
+        <div class="feature-card">
+
+            <i class="fa-solid fa-calendar-days"></i>
+
+            <h3>Meal Planner</h3>
+
+            <p>
+
+                Plan meals for the entire week.
+
+            </p>
+
+        </div>
+
+        <div class="feature-card">
+
+            <i class="fa-solid fa-cart-shopping"></i>
+
+            <h3>Shopping List</h3>
+
+            <p>
+
+                Automatically generate grocery lists.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= MEAL PLANNER ================= -->
+
+<section class="planner" id="planner">
+
+    <h2>
+
+        📅 Weekly Meal Planner
+
+    </h2>
+
+    <div class="planner-grid">
+
+        <div class="planner-card">
+
+            <h3>Monday</h3>
+
+            <select></select>
+
+        </div>
+
+        <div class="planner-card">
+
+            <h3>Tuesday</h3>
+
+            <select></select>
+
+        </div>
+
+        <div class="planner-card">
+
+            <h3>Wednesday</h3>
+
+            <select></select>
+
+        </div>
+
+        <div class="planner-card">
+
+            <h3>Thursday</h3>
+
+            <select></select>
+
+        </div>
+
+        <div class="planner-card">
+
+            <h3>Friday</h3>
+
+            <select></select>
+
+        </div>
+
+        <div class="planner-card">
+
+            <h3>Saturday</h3>
+
+            <select></select>
+
+        </div>
+
+        <div class="planner-card">
+
+            <h3>Sunday</h3>
+
+            <select></select>
+
+        </div>
+
+    </div>
+
+    <button id="saveMeal">
+
+        Save Meal Plan
+
+    </button>
+
+</section>
+
+<!-- ================= SHOPPING LIST ================= -->
+
+<section class="shopping" id="shopping">
+
+    <h2>
+
+        🛒 Smart Shopping List
+
+    </h2>
+
+    <div class="shopping-container">
+
+        <ul id="shoppingList">
+
+        </ul>
+
+    </div>
+
+    <button id="generateList">
+
+        Generate Shopping List
+
+    </button>
+
+</section>
+
+<!-- ================= TIMER ================= -->
+
+<section class="timer-section">
+
+    <h2>
+
+        ⏲ Cooking Timer
+
+    </h2>
+
+    <div class="timer-box">
+
+        <h1 id="display">
+
+            00:00
+
+        </h1>
+
+        <input
+            id="minutes"
+            type="number"
+            placeholder="Minutes">
+
+        <div class="timer-buttons">
+
+            <button id="start">
+
+                Start
+
+            </button>
+
+            <button id="pause">
+
+                Pause
+
+            </button>
+
+            <button id="reset">
+
+                Reset
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= RECENTLY VIEWED ================= -->
+
+<section class="recent">
+
+    <h2>
+
+        👀 Recently Viewed
+
+    </h2>
+
+    <div id="recentRecipes">
+
+    </div>
+
+</section>
+
+<!-- ================= MODAL ================= -->
+
+<div id="recipeModal" class="modal">
+
+    <div class="modal-content">
+
+        <span class="close">
+
+            &times;
+
+        </span>
+
+        <div id="recipeDetails">
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= NEWSLETTER ================= -->
+
+<section class="newsletter">
+
+    <div class="newsletter-content">
+
+        <h2>
+
+            Never Miss A Recipe
+
+        </h2>
+
+        <p>
+
+            Join thousands of food lovers and receive
+            new recipes every week.
+
+        </p>
+
+        <div class="newsletter-box">
+
+            <input
+                type="email"
+                placeholder="Enter your email">
+
+            <button>
+
+                Subscribe
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer id="contact">
+
+    <div class="footer-grid">
+
+        <div>
+
+            <h2>
+
+                🍽 FlavorForge
+
+            </h2>
+
+            <p>
+
+                Bringing food lovers together through
+                delicious recipes and beautiful experiences.
+
+            </p>
+
+        </div>
+
+        <div>
+
+            <h3>
+
+                Explore
+
+            </h3>
+
+            <a href="#">Home</a>
+
+            <a href="#">Recipes</a>
+
+            <a href="#">Favorites</a>
+
+            <a href="#">Meal Planner</a>
+
+        </div>
+
+        <div>
+
+            <h3>
+
+                Categories
+
+            </h3>
+
+            <a href="#">Italian</a>
+
+            <a href="#">Indian</a>
+
+            <a href="#">Desserts</a>
+
+            <a href="#">Healthy</a>
+
+        </div>
+
+        <div>
+
+            <h3>
+
+                Follow Us
+
+            </h3>
+
+            <div class="socials">
+
+                <i class="fab fa-facebook"></i>
+
+                <i class="fab fa-instagram"></i>
+
+                <i class="fab fa-x-twitter"></i>
+
+                <i class="fab fa-github"></i>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <hr>
+
+    <p class="copyright">
+
+        © 2026 FlavorForge • Crafted with ❤️ by Bhavika
+
+    </p>
+
+</footer>
+
+<!-- Scroll To Top -->
+
+<button id="topBtn">
+
+    <i class="fa-solid fa-arrow-up"></i>
+
+</button>
+
+<!-- Loading Screen -->
+
+<div id="loader">
+
+    <div class="loader-spinner"></div>
+
+    <h3>
+
+        Preparing Delicious Recipes...
+
+    </h3>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

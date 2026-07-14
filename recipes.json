@@ -1,0 +1,716 @@
+[
+  {
+    "id": 1,
+    "name": "Classic Margherita Pizza",
+    "category": "Italian",
+    "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80",
+    "description": "A traditional Italian pizza topped with fresh mozzarella, basil, and tomato sauce.",
+    "time": "30 mins",
+    "calories": "285 kcal",
+    "ingredients": [
+      "Pizza Dough",
+      "Tomato Sauce",
+      "Fresh Mozzarella",
+      "Fresh Basil",
+      "Olive Oil",
+      "Salt"
+    ],
+    "steps": [
+      "Preheat oven to 250°C.",
+      "Spread tomato sauce over the dough.",
+      "Add mozzarella slices.",
+      "Bake for 12–15 minutes.",
+      "Top with basil leaves and drizzle olive oil."
+    ]
+  },
+
+  {
+    "id": 2,
+    "name": "Butter Chicken",
+    "category": "Indian",
+    "image": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=900&q=80",
+    "description": "Creamy tomato-based curry with tender grilled chicken pieces.",
+    "time": "45 mins",
+    "calories": "520 kcal",
+    "ingredients": [
+      "Chicken",
+      "Butter",
+      "Cream",
+      "Tomato Puree",
+      "Garam Masala",
+      "Garlic",
+      "Ginger"
+    ],
+    "steps": [
+      "Marinate chicken.",
+      "Grill until lightly charred.",
+      "Prepare butter tomato gravy.",
+      "Mix chicken with gravy.",
+      "Simmer with cream before serving."
+    ]
+  },
+
+  {
+    "id": 3,
+    "name": "Chocolate Lava Cake",
+    "category": "Dessert",
+    "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=900&q=80",
+    "description": "Soft chocolate cake with a warm molten chocolate center.",
+    "time": "25 mins",
+    "calories": "410 kcal",
+    "ingredients": [
+      "Dark Chocolate",
+      "Butter",
+      "Eggs",
+      "Sugar",
+      "Flour"
+    ],
+    "steps": [
+      "Melt chocolate and butter.",
+      "Mix eggs and sugar.",
+      "Fold in flour.",
+      "Pour into ramekins.",
+      "Bake for 12 minutes."
+    ]
+  },
+
+  {
+    "id": 4,
+    "name": "Chicken Biryani",
+    "category": "Indian",
+"image": "assets/images/biryani.jpg",    
+"description": "Fragrant basmati rice layered with spicy chicken.",
+    "time": "60 mins",
+    "calories": "650 kcal",
+    "ingredients": [
+      "Basmati Rice",
+      "Chicken",
+      "Onions",
+      "Yogurt",
+      "Biryani Masala",
+      "Mint",
+      "Coriander"
+    ],
+    "steps": [
+      "Cook rice until 70% done.",
+      "Prepare chicken masala.",
+      "Layer rice and chicken.",
+      "Cook on dum for 25 minutes.",
+      "Serve hot."
+    ]
+  },
+
+  {
+    "id": 5,
+    "name": "Caesar Salad",
+    "category": "Healthy",
+    "image": "https://images.unsplash.com/photo-1546793665-c74683f339c1?auto=format&fit=crop&w=900&q=80",
+    "description": "Fresh lettuce tossed with creamy Caesar dressing and croutons.",
+    "time": "15 mins",
+    "calories": "210 kcal",
+    "ingredients": [
+      "Lettuce",
+      "Parmesan",
+      "Croutons",
+      "Caesar Dressing",
+      "Black Pepper"
+    ],
+    "steps": [
+      "Wash lettuce.",
+      "Prepare dressing.",
+      "Mix all ingredients.",
+      "Top with parmesan.",
+      "Serve chilled."
+    ]
+  },
+
+  {
+    "id": 6,
+    "name": "Veg Hakka Noodles",
+    "category": "Chinese",
+    "image": "https://images.unsplash.com/photo-1617093727343-374698b1b08d?auto=format&fit=crop&w=900&q=80",
+    "description": "Indo-Chinese stir-fried noodles packed with vegetables.",
+    "time": "25 mins",
+    "calories": "340 kcal",
+    "ingredients": [
+      "Noodles",
+      "Carrot",
+      "Capsicum",
+      "Cabbage",
+      "Soy Sauce",
+      "Garlic"
+    ],
+    "steps": [
+      "Boil noodles.",
+      "Stir-fry vegetables.",
+      "Add sauces.",
+      "Mix noodles.",
+      "Serve hot."
+    ]
+  },
+{
+  "id": 7,
+  "name": "Fluffy Pancakes",
+  "category": "Breakfast",
+  "image": "https://images.unsplash.com/photo-1528207776546-365bb710ee93?auto=format&fit=crop&w=900&q=80",
+  "description": "Soft and fluffy pancakes served with maple syrup and berries.",
+  "time": "20 mins",
+  "calories": "320 kcal",
+  "ingredients": [
+    "Flour",
+    "Milk",
+    "Egg",
+    "Butter",
+    "Sugar",
+    "Baking Powder"
+  ],
+  "steps": [
+    "Mix dry ingredients.",
+    "Whisk milk, eggs and butter.",
+    "Combine both mixtures.",
+    "Cook on a hot pan until golden.",
+    "Serve with maple syrup."
+  ]
+},
+
+{
+  "id": 8,
+  "name": "Veggie Burger",
+  "category": "Burger",
+  "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+  "description": "A delicious vegetable patty with fresh lettuce and cheese.",
+  "time": "25 mins",
+  "calories": "430 kcal",
+  "ingredients": [
+    "Burger Bun",
+    "Veg Patty",
+    "Cheese",
+    "Tomato",
+    "Lettuce",
+    "Mayonnaise"
+  ],
+  "steps": [
+    "Toast buns.",
+    "Cook the patty.",
+    "Layer vegetables.",
+    "Add cheese.",
+    "Serve hot."
+  ]
+},
+
+{
+  "id": 9,
+  "name": "Sushi Rolls",
+  "category": "Japanese",
+  "image": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=900&q=80",
+  "description": "Fresh sushi rolls filled with rice, vegetables and seafood.",
+  "time": "50 mins",
+  "calories": "290 kcal",
+  "ingredients": [
+    "Sushi Rice",
+    "Nori",
+    "Salmon",
+    "Cucumber",
+    "Avocado",
+    "Soy Sauce"
+  ],
+  "steps": [
+    "Prepare sushi rice.",
+    "Place nori on bamboo mat.",
+    "Add fillings.",
+    "Roll tightly.",
+    "Slice and serve."
+  ]
+},
+
+{
+  "id": 10,
+  "name": "Tacos",
+  "category": "Mexican",
+  "image": "https://images.unsplash.com/photo-1552332386-f8dd00dc2f85?auto=format&fit=crop&w=900&q=80",
+  "description": "Crunchy tacos filled with seasoned meat, vegetables and salsa.",
+  "time": "30 mins",
+  "calories": "410 kcal",
+  "ingredients": [
+    "Taco Shells",
+    "Chicken",
+    "Lettuce",
+    "Cheese",
+    "Salsa",
+    "Onion"
+  ],
+  "steps": [
+    "Cook chicken.",
+    "Prepare vegetables.",
+    "Fill taco shells.",
+    "Top with cheese.",
+    "Serve immediately."
+  ]
+},
+
+{
+  "id": 11,
+  "name": "Mango Smoothie",
+  "category": "Drinks",
+  "image": "https://images.unsplash.com/photo-1623065422902-30a2d299bbe4?auto=format&fit=crop&w=900&q=80",
+  "description": "Refreshing mango smoothie blended with yogurt.",
+  "time": "10 mins",
+  "calories": "180 kcal",
+  "ingredients": [
+    "Mango",
+    "Yogurt",
+    "Milk",
+    "Honey",
+    "Ice Cubes"
+  ],
+  "steps": [
+    "Add all ingredients.",
+    "Blend until smooth.",
+    "Pour into glasses.",
+    "Serve chilled."
+  ]
+},
+
+{
+  "id": 12,
+  "name": "Spaghetti Carbonara",
+  "category": "Italian",
+  "image": "https://images.unsplash.com/photo-1612874742237-6526221588e3?auto=format&fit=crop&w=900&q=80",
+  "description": "Classic Italian pasta with creamy egg sauce and bacon.",
+  "time": "30 mins",
+  "calories": "560 kcal",
+  "ingredients": [
+    "Spaghetti",
+    "Eggs",
+    "Parmesan",
+    "Bacon",
+    "Black Pepper"
+  ],
+  "steps": [
+    "Cook pasta.",
+    "Fry bacon.",
+    "Mix eggs and cheese.",
+    "Combine everything.",
+    "Serve immediately."
+  ]
+},
+
+{
+  "id": 13,
+  "name": "Greek Salad",
+  "category": "Healthy",
+  "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=900&q=80",
+  "description": "Fresh Mediterranean salad with feta cheese and olives.",
+  "time": "15 mins",
+  "calories": "190 kcal",
+  "ingredients": [
+    "Tomatoes",
+    "Cucumber",
+    "Feta",
+    "Olives",
+    "Olive Oil"
+  ],
+  "steps": [
+    "Chop vegetables.",
+    "Add feta.",
+    "Drizzle olive oil.",
+    "Season.",
+    "Serve fresh."
+  ]
+},
+
+{
+  "id": 14,
+  "name": "Blueberry Cheesecake",
+  "category": "Dessert",
+  "image": "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=900&q=80",
+  "description": "Creamy baked cheesecake topped with blueberry sauce.",
+  "time": "90 mins",
+  "calories": "470 kcal",
+  "ingredients": [
+    "Cream Cheese",
+    "Biscuits",
+    "Butter",
+    "Blueberries",
+    "Sugar"
+  ],
+  "steps": [
+    "Prepare crust.",
+    "Mix filling.",
+    "Bake.",
+    "Cool completely.",
+    "Top with blueberries."
+  ]
+},
+
+{
+  "id": 15,
+  "name": "Chicken Fried Rice",
+  "category": "Chinese",
+  "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=900&q=80",
+  "description": "Flavorful fried rice tossed with chicken and vegetables.",
+  "time": "30 mins",
+  "calories": "480 kcal",
+  "ingredients": [
+    "Rice",
+    "Chicken",
+    "Egg",
+    "Carrot",
+    "Soy Sauce",
+    "Spring Onion"
+  ],
+  "steps": [
+    "Cook rice.",
+    "Cook chicken.",
+    "Scramble eggs.",
+    "Mix everything.",
+    "Serve hot."
+  ]
+},
+{
+  "id": 16,
+  "name": "Creamy Alfredo Pasta",
+  "category": "Italian",
+  "image": "https://images.unsplash.com/photo-1645112411341-6c4fd023714a?auto=format&fit=crop&w=900&q=80",
+  "description": "Creamy Alfredo pasta loaded with parmesan cheese.",
+  "time": "25 mins",
+  "calories": "540 kcal",
+  "ingredients": [
+    "Pasta",
+    "Butter",
+    "Cream",
+    "Parmesan",
+    "Garlic",
+    "Parsley"
+  ],
+  "steps": [
+    "Boil pasta.",
+    "Cook garlic in butter.",
+    "Add cream.",
+    "Mix parmesan.",
+    "Combine pasta."
+  ]
+},
+
+{
+  "id": 17,
+  "name": "Burrito Bowl",
+  "category": "Mexican",
+  "image": "https://images.unsplash.com/photo-1543339308-43e59d6b73a6?auto=format&fit=crop&w=900&q=80",
+  "description": "Healthy Mexican rice bowl packed with veggies.",
+  "time": "30 mins",
+  "calories": "490 kcal",
+  "ingredients": [
+    "Rice",
+    "Beans",
+    "Corn",
+    "Chicken",
+    "Cheese",
+    "Salsa"
+  ],
+  "steps": [
+    "Cook rice.",
+    "Prepare vegetables.",
+    "Cook chicken.",
+    "Arrange everything in a bowl.",
+    "Top with salsa."
+  ]
+},
+
+{
+  "id": 18,
+  "name": "Tandoori Chicken",
+  "category": "Indian",
+  "image": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=900&q=80",
+  "description": "Juicy tandoori chicken marinated with yogurt and spices.",
+  "time": "50 mins",
+  "calories": "430 kcal",
+  "ingredients": [
+    "Chicken",
+    "Yogurt",
+    "Lemon",
+    "Tandoori Masala",
+    "Garlic",
+    "Ginger"
+  ],
+  "steps": [
+    "Marinate chicken.",
+    "Rest for 2 hours.",
+    "Bake or grill.",
+    "Brush butter.",
+    "Serve hot."
+  ]
+},
+
+{
+  "id": 19,
+  "name": "Japanese Ramen",
+  "category": "Japanese",
+  "image": "https://images.unsplash.com/photo-1612929633738-8fe44f7ec841?auto=format&fit=crop&w=900&q=80",
+  "description": "Traditional ramen served with eggs and vegetables.",
+  "time": "40 mins",
+  "calories": "520 kcal",
+  "ingredients": [
+    "Ramen Noodles",
+    "Broth",
+    "Egg",
+    "Spring Onion",
+    "Soy Sauce"
+  ],
+  "steps": [
+    "Prepare broth.",
+    "Cook noodles.",
+    "Boil eggs.",
+    "Assemble bowl.",
+    "Serve hot."
+  ]
+},
+
+{
+  "id": 20,
+  "name": "French Toast",
+  "category": "Breakfast",
+  "image": "https://images.unsplash.com/photo-1484723091739-30a097e8f929?auto=format&fit=crop&w=900&q=80",
+  "description": "Golden crispy French toast with maple syrup.",
+  "time": "20 mins",
+  "calories": "310 kcal",
+  "ingredients": [
+    "Bread",
+    "Egg",
+    "Milk",
+    "Sugar",
+    "Butter"
+  ],
+  "steps": [
+    "Mix eggs and milk.",
+    "Dip bread.",
+    "Cook both sides.",
+    "Serve warm."
+  ]
+},
+
+{
+  "id": 21,
+  "name": "Red Velvet Cupcakes",
+  "category": "Dessert",
+  "image": "https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=900&q=80",
+  "description": "Soft red velvet cupcakes with cream cheese frosting.",
+  "time": "45 mins",
+  "calories": "380 kcal",
+  "ingredients": [
+    "Flour",
+    "Cocoa",
+    "Sugar",
+    "Butter",
+    "Cream Cheese"
+  ],
+  "steps": [
+    "Prepare batter.",
+    "Bake cupcakes.",
+    "Cool.",
+    "Add frosting."
+  ]
+},
+
+{
+  "id": 22,
+  "name": "Grilled Cheese Sandwich",
+  "category": "Breakfast",
+  "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=900&q=80",
+  "description": "Crispy toasted bread filled with melted cheese.",
+  "time": "15 mins",
+  "calories": "320 kcal",
+  "ingredients": [
+    "Bread",
+    "Cheddar",
+    "Butter"
+  ],
+  "steps": [
+    "Butter bread.",
+    "Add cheese.",
+    "Toast until golden."
+  ]
+},
+
+{
+  "id": 23,
+  "name": "Garlic Butter Shrimp",
+  "category": "Healthy",
+  "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=900&q=80",
+  "description": "Juicy shrimp tossed in garlic butter sauce.",
+  "time": "20 mins",
+  "calories": "290 kcal",
+  "ingredients": [
+    "Shrimp",
+    "Butter",
+    "Garlic",
+    "Parsley",
+    "Lemon"
+  ],
+  "steps": [
+    "Cook garlic.",
+    "Add shrimp.",
+    "Season.",
+    "Finish with parsley."
+  ]
+},
+
+{
+  "id": 24,
+  "name": "Paneer Butter Masala",
+  "category": "Indian",
+  "image": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=900&q=80",
+  "description": "Rich and creamy paneer curry loved across India.",
+  "time": "35 mins",
+  "calories": "510 kcal",
+  "ingredients": [
+    "Paneer",
+    "Butter",
+    "Cream",
+    "Tomatoes",
+    "Cashews"
+  ],
+  "steps": [
+    "Cook tomato gravy.",
+    "Blend smooth.",
+    "Add paneer.",
+    "Finish with cream."
+  ]
+},
+
+{
+  "id": 25,
+  "name": "Pancake",
+  "category": "Chinese",
+  "image": "assets/images/pancake.jpg",
+  "description": "Soft pancake with spicy chutney.",
+  "time": "40 mins",
+  "calories": "330 kcal",
+  "ingredients": [
+    "Flour",
+    "Vegetables",
+    "Garlic",
+    "Ginger",
+    "Soy Sauce"
+  ],
+  "steps": [
+    "Prepare filling.",
+    "Shape dumplings.",
+    "Steam.",
+    "Serve hot."
+  ]
+},
+
+{
+  "id": 26,
+  "name": "Chocolate Chip Cookies",
+  "category": "Dessert",
+  "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=900&q=80",
+  "description": "Classic cookies packed with chocolate chips.",
+  "time": "25 mins",
+  "calories": "260 kcal",
+  "ingredients": [
+    "Flour",
+    "Butter",
+    "Sugar",
+    "Chocolate Chips"
+  ],
+  "steps": [
+    "Mix ingredients.",
+    "Shape cookies.",
+    "Bake.",
+    "Cool."
+  ]
+},
+
+{
+  "id": 27,
+  "name": "Falafel Wrap",
+  "category": "Healthy",
+  "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=80",
+  "description": "Healthy wrap stuffed with crispy falafel.",
+  "time": "25 mins",
+  "calories": "360 kcal",
+  "ingredients": [
+    "Falafel",
+    "Wrap",
+    "Lettuce",
+    "Tomato",
+    "Tahini"
+  ],
+  "steps": [
+    "Cook falafel.",
+    "Prepare vegetables.",
+    "Wrap everything.",
+    "Serve."
+  ]
+},
+
+{
+  "id": 28,
+  "name": "Oreo Milkshake",
+  "category": "Drinks",
+  "image": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=900&q=80",
+  "description": "Creamy Oreo milkshake topped with whipped cream.",
+  "time": "10 mins",
+  "calories": "410 kcal",
+  "ingredients": [
+    "Oreos",
+    "Milk",
+    "Ice Cream",
+    "Chocolate Syrup"
+  ],
+  "steps": [
+    "Blend ingredients.",
+    "Pour into glass.",
+    "Top with whipped cream."
+  ]
+},
+
+{
+  "id": 29,
+  "name": "Apple Pie",
+  "category": "Dessert",
+  "image": "https://images.unsplash.com/photo-1562007908-17c67e878c88?auto=format&fit=crop&w=900&q=80",
+  "description": "Classic homemade apple pie with cinnamon.",
+  "time": "60 mins",
+  "calories": "420 kcal",
+  "ingredients": [
+    "Apples",
+    "Pie Crust",
+    "Butter",
+    "Sugar",
+    "Cinnamon"
+  ],
+  "steps": [
+    "Prepare filling.",
+    "Fill crust.",
+    "Bake.",
+    "Cool before serving."
+  ]
+},
+
+{
+  "id": 30,
+  "name": "Quinoa Power Bowl",
+  "category": "Healthy",
+  "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+  "description": "Protein-rich quinoa bowl with fresh vegetables.",
+  "time": "25 mins",
+  "calories": "340 kcal",
+  "ingredients": [
+    "Quinoa",
+    "Avocado",
+    "Spinach",
+    "Cherry Tomatoes",
+    "Chickpeas"
+  ],
+  "steps": [
+    "Cook quinoa.",
+    "Prepare vegetables.",
+    "Arrange everything.",
+    "Drizzle dressing.",
+    "Serve fresh."
+  ]
+}
+]
